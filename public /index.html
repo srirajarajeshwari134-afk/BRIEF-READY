@@ -1,0 +1,90 @@
+<div id="loadingState" class="loading-state hidden">
+                        <div class="loader"></div>
+                        <p>Creating your project brief...</p>
+                    </div>
+
+                    <div id="briefOutput" class="brief-output hidden">
+                        <div class="output-header">
+                            <span class="success-label">✓ Brief generated</span>
+                            <button type="button" id="copyBtn" class="secondary-btn">Copy brief</button>
+                        </div>
+
+                        <h2 id="outputTitle">Project Brief</h2>
+
+                        <div class="output-section">
+                            <h4>Project Overview</h4>
+                            <p id="overviewOutput"></p>
+                        </div>
+
+                        <div class="output-section">
+                            <h4>Objectives</h4>
+                            <ul id="objectivesOutput"></ul>
+                        </div>
+
+                        <div class="output-section">
+                            <h4>Target Audience</h4>
+                            <p id="audienceOutput"></p>
+                        </div>
+
+                        <div class="output-section">
+                            <h4>Key Requirements</h4>
+                            <ul id="requirementsOutput"></ul>
+                        </div>
+
+                        <div class="output-section">
+                            <h4>Suggested Timeline</h4>
+                            <p id="timelineOutput"></p>
+                        </div>
+
+                        <div class="output-section">
+                            <h4>Additional Notes</h4>
+                            <p id="notesOutput"></p>
+                        </div>
+
+                        <button type="button" id="saveBtn" class="primary-btn">
+                            Save Brief
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section id="historyPage" class="page-content hidden">
+            <div class="welcome-section">
+                <span class="eyebrow">YOUR PREVIOUS WORK</span>
+                <h1>Brief <span>History.</span></h1>
+                <p>Access your previously generated project briefs.</p>
+            </div>
+
+            <div class="history-card">
+                <div class="card-heading">
+                    <div>
+                        <h3>Saved briefs</h3>
+                        <p>Your saved project history.</p>
+                    </div>
+                </div>
+                <div id="historyList" class="history-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">◷</div>
+                        <h3>No saved briefs yet</h3>
+                        <p>Your saved briefs will appear here.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>BriefReady © 2026 · Built for clearer projects.</p>
+        </footer>
+
+    </main>
+</div>
+
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="message.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
